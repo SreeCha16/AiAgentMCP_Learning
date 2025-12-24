@@ -1,0 +1,34 @@
+{
+  "name": "playwright-login-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright test framework with extent report for login test automation",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:slow": "playwright test --headed --slomo=500",
+    "test:report": "playwright show-report",
+    "cleanup": "node cleanup.js",
+    "run:all": "node run-all-tests.js",
+    "report:generate": "node generate-report.js"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "extent-report",
+    "login"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "@types/node": "^22.0.0",
+    "github-mcp": "^0.0.7"
+  },
+  "dependencies": {
+    "playwright": "^1.48.2"
+  }
+}

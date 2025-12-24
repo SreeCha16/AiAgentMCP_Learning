@@ -1,0 +1,42 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "install",
+			"group": "clean",
+			"problemMatcher": [],
+			"label": "npm: install",
+			"detail": "install dependencies from package"
+		},
+		{
+			"label": "Generate Report",
+			"type": "shell",
+			"command": "cd /Users/SreeCha/VisualStudio/AIAgentMCP_Learning && node generate-report.js && echo 'Report generated successfully!'",
+			"group": "build"
+		},
+		{
+			"label": "Cleanup Old Results",
+			"type": "shell",
+			"command": "cd /Users/SreeCha/VisualStudio/AIAgentMCP_Learning && node cleanup.js",
+			"group": "build",
+			"detail": "Clear all screenshots and reports to manage storage"
+		},
+		{
+			"label": "Run All Tests (with Report)",
+			"type": "shell",
+			"command": "cd /Users/SreeCha/VisualStudio/AIAgentMCP_Learning && node run-all-tests.js",
+			"group": "build",
+			"isBackground": false,
+			"detail": "Clean, run tests in slow mode (headed), and generate report"
+		},
+		{
+			"label": "Run Tests (Slow Motion)",
+			"type": "shell",
+			"command": "cd /Users/SreeCha/VisualStudio/AIAgentMCP_Learning && npx playwright test --headed --slomo=500",
+			"group": "build",
+			"isBackground": false,
+			"detail": "Run tests in headed mode with 500ms slow motion - great for observing test execution"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"servers": {
+		"playwright": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest"
+			],
+			"type": "stdio"
+		},
+		"github": {
+			"command": "npx",
+			"args": [
+				"github-mcp"
+			],
+			"env": {
+				"GITHUB_PERSONAL_ACCESS_TOKEN": "your-github-token-here"
+			},
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}
